@@ -1,4 +1,4 @@
-# 🌍 Trave Nest
+# 🌍 Travel Nest
 
 **Trave Nest** is a modern, responsive travel and tourism landing page built with **React**, **Vite**, and **Tailwind CSS**. It showcases luxury travel experiences through elegant UI, smooth interactions, and a fully responsive design.
 
